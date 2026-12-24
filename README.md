@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Andrew Ihab, Senior Agentic AI and Automation Engineer at VOIS. I build multi-agent RAG systems, knowledge graphs for LLMs, AI-written design docs and full-stack AI products.">
+  <img src="./assets/banner.svg" width="100%" alt="Andrew Ihab, Senior Agentic AI and Automation Engineer at VOIS. I build multi-agent RAG systems, knowledge graphs for LLMs, AI-written design docs and full-stack AI products.">
 </p>
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="28" alt="👋"> About me

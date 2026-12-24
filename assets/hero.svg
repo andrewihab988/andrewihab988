@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" role="img" aria-labelledby="t d">
-<title id="t">Andrew Ihab, AI and Automation Engineer</title>
+<title id="t">Andrew Ihab, Senior Agentic AI and Automation Engineer</title>
 <desc id="d">I build multi-agent RAG systems, knowledge graphs for LLMs, AI-written design docs and full-stack AI products.</desc>
 <style>
 .t{font:600 25px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#5fe3c0;opacity:0}
@@ -20,7 +20,7 @@
 <text x="53" y="162" font-size="70" font-weight="800" letter-spacing="-1.5" fill="#f5f1e6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Andrew Ihab</text>
 <text x="56" y="222" font-size="25" font-weight="700" fill="#ffb84d" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">&gt;</text>
 <text class="t l0" x="82" y="222" textLength="345" lengthAdjust="spacingAndGlyphs">multi-agent RAG systems</text><rect class="caret c0" x="86" y="200" width="3" height="27" fill="#ffb84d"/><text class="t l1" x="82" y="222" textLength="375" lengthAdjust="spacingAndGlyphs">knowledge graphs for LLMs</text><rect class="caret c1" x="86" y="200" width="3" height="27" fill="#ffb84d"/><text class="t l2" x="82" y="222" textLength="330" lengthAdjust="spacingAndGlyphs">AI-written design docs</text><rect class="caret c2" x="86" y="200" width="3" height="27" fill="#ffb84d"/><text class="t l3" x="82" y="222" textLength="330" lengthAdjust="spacingAndGlyphs">full-stack AI products</text><rect class="caret c3" x="86" y="200" width="3" height="27" fill="#ffb84d"/>
-<text x="56" y="285" font-size="22" fill="#a9c9c8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">AI and Automation Engineer at VOIS</text>
+<text x="56" y="285" font-size="22" fill="#a9c9c8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Senior Agentic AI and Automation Engineer at VOIS</text>
 <path d="M800 53L800 165" stroke="#2b535a" stroke-width="2"/><path class="pulse" pathLength="100" style="animation-delay:0.0s" d="M800 53L800 165"/><path d="M926 130L800 165" stroke="#2b535a" stroke-width="2"/><path class="pulse" pathLength="100" style="animation-delay:-0.7s" d="M926 130L800 165"/><path d="M878 256L800 165" stroke="#2b535a" stroke-width="2"/><path class="pulse" pathLength="100" style="animation-delay:-1.4s" d="M878 256L800 165"/><path d="M722 256L800 165" stroke="#2b535a" stroke-width="2"/><path class="pulse" pathLength="100" style="animation-delay:-2.1s" d="M722 256L800 165"/><path d="M674 130L800 165" stroke="#2b535a" stroke-width="2"/><path class="pulse" pathLength="100" style="animation-delay:-2.8s" d="M674 130L800 165"/>
 <circle class="core" cx="800" cy="165" r="48" fill="#ffb84d" opacity=".2"/>
 <circle cx="800" cy="165" r="40" fill="#ffb84d"/>

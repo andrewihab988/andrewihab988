@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Andrew Ihab, AI and Automation Engineer at VOIS. I build multi-agent RAG systems, knowledge graphs for LLMs, AI-written design docs and full-stack AI products.">
+  <img src="./assets/hero.svg" width="100%" alt="Andrew Ihab, Senior Agentic AI and Automation Engineer at VOIS. I build multi-agent RAG systems, knowledge graphs for LLMs, AI-written design docs and full-stack AI products.">
 </p>
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="28" alt="👋"> About me
 
 - 🤖 I build AI agents and the systems that give them reliable context
 - 🧩 I work across the stack, from retrieval pipelines and APIs to the React UI on top
-- 🏢 AI and Automation Engineer at **VOIS**
+- 🏢 Senior Agentic AI and Automation Engineer at **VOIS**
 - 💬 Ask me about **RAG, multi-agent systems, FastAPI and knowledge graphs**
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="28" alt="🚀"> Things I've built
